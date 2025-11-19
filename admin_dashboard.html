@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="General Hospital Admin Dashboard - View patient messages and vital readings.">
+    <title>Admin Dashboard - General Hospital</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="container">
+            <div class="nav-wrapper">
+                <div class="logo">
+                    <img src="images/hospital-logo.svg" 
+                         alt="General Hospital Logo" 
+                         loading="eager"
+                         onerror="this.src='images/hospital-logo.png'; this.onerror=null;">
+                    <h2>General Hospital</h2>
+                </div>
+                <ul class="nav-menu">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="#" id="logoutBtn" class="btn-login">Logout</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Dashboard Container -->
+    <div class="dashboard-container">
+        <div class="container">
+            <div class="dashboard-header">
+                <h1>Admin Dashboard</h1>
+                <div>
+                    <span id="userEmail" style="color: var(--text-secondary); margin-right: 1rem;"></span>
+                </div>
+            </div>
+
+            <!-- Messages Section -->
+            <div class="data-table" style="margin-bottom: 2rem;">
+                <h2 style="margin-bottom: 1.5rem; color: var(--primary);">Contact Messages</h2>
+                <div id="messagesLoading" class="empty-state">Loading messages...</div>
+                <div id="messagesTable" style="display: none;">
+                    <table>
+                        <thead>
+                            <tr>
+                                <th>Name</th>
+                                <th>Email</th>
+                                <th>Message</th>
+                                <th>Date</th>
+                            </tr>
+                        </thead>
+                        <tbody id="messagesBody">
+                        </tbody>
+                    </table>
+                </div>
+                <div id="messagesEmpty" class="empty-state" style="display: none;">
+                    No messages found.
+                </div>
+            </div>
+
+            <!-- Patient Vitals Section -->
+            <div class="data-table">
+                <h2 style="margin-bottom: 1.5rem; color: var(--primary);">Patient Vital Readings</h2>
+                <div id="vitalsLoading" class="empty-state">Loading vital readings...</div>
+                <div id="vitalsTable" style="display: none;">
+                    <table>
+                        <thead>
+                            <tr>
+                                <th>Patient Name</th>
+                                <th>Vital Type</th>
+                                <th>Reading Value</th>
+                                <th>Submitted At</th>
+                            </tr>
+                        </thead>
+                        <tbody id="vitalsBody">
+                        </tbody>
+                    </table>
+                </div>
+                <div id="vitalsEmpty" class="empty-state" style="display: none;">
+                    No vital readings found.
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>General Hospital</h3>
+                    <p>Delivering exceptional healthcare services with cutting-edge technology and compassionate care.</p>
+                </div>
+                <div class="footer-section">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="about.html">About</a></li>
+                        <li><a href="services.html">Services</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Services</h4>
+                    <ul>
+                        <li><a href="services.html">Home Health Care</a></li>
+                        <li><a href="technology.html">Technology</a></li>
+                        <li><a href="services.html#departments">Departments</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Contact</h4>
+                    <p>Email: info@generalhospital.com</p>
+                    <p>Phone: (555) 123-4567</p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 General Hospital. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Firebase SDK -->
+    <script type="module" src="js/firebase-config.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+    <script type="module" src="js/dashboard.js"></script>
+</body>
+</html>
+

@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Explore General Hospital's comprehensive services including Home Health Care, ICU, Emergency, and specialized departments.">
+    <title>Services - General Hospital</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="container">
+            <div class="nav-wrapper">
+                <div class="logo">
+                    <img src="images/hospital-logo.svg" 
+                         alt="General Hospital Logo" 
+                         loading="eager"
+                         onerror="this.src='images/hospital-logo.png'; this.onerror=null;">
+                    <h2>General Hospital</h2>
+                </div>
+                <ul class="nav-menu" id="navMenu">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="about.html">About</a></li>
+                    <li><a href="services.html" class="active">Services</a></li>
+                    <li><a href="technology.html">Technology</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                    <li><a href="login.html" class="btn-login">Login</a></li>
+                </ul>
+                <div class="hamburger" id="hamburger">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Services Hero -->
+    <section class="hero">
+        <div class="container">
+            <div class="hero-content">
+                <h1 class="hero-title">Our Healthcare Services</h1>
+                <p class="hero-subtitle">Comprehensive medical care across multiple departments, with a special focus on innovative Home Health Care solutions.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Home Health Care Section -->
+    <section class="services-overview">
+        <div class="container">
+            <h2 class="section-title">Home Health Care</h2>
+            <div class="highlight-content">
+                <div class="highlight-text">
+                    <h3>Remote Monitoring from Home</h3>
+                    <p>Our Home Health Care program allows patients to receive professional medical monitoring and care from the comfort of their own homes. This innovative approach reduces hospital visits while maintaining high-quality medical oversight.</p>
+                    
+                    <h4 style="margin-top: 2rem; margin-bottom: 1rem;">Routine Monitoring Activities</h4>
+                    <ul class="feature-list">
+                        <li>✓ Blood Pressure Monitoring</li>
+                        <li>✓ Heart Rate Tracking</li>
+                        <li>✓ Glucose Level Monitoring</li>
+                        <li>✓ Weight and Vital Signs</li>
+                        <li>✓ Medication Compliance</li>
+                    </ul>
+
+                    <h4 style="margin-top: 2rem; margin-bottom: 1rem;">Clinician Visits & Inspections</h4>
+                    <p>Our trained clinicians make regular home visits to:</p>
+                    <ul class="feature-list">
+                        <li>✓ Perform physical examinations</li>
+                        <li>✓ Review patient progress</li>
+                        <li>✓ Adjust treatment plans</li>
+                        <li>✓ Provide education and support</li>
+                        <li>✓ Ensure equipment functionality</li>
+                    </ul>
+                </div>
+                <div class="highlight-image">
+                    <div class="image-placeholder">
+                        <img src="https://images.unsplash.com/photo-1582719471384-894fbb16e074?w=800&h=600&fit=crop&q=80" 
+                             alt="Nurse checking patient vital signs at home" 
+                             loading="lazy"
+                             onerror="this.src='https://via.placeholder.com/800x600/E8F4F8/5A5A5A?text=Home+Health+Monitoring'">
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Lifeline Feature -->
+    <section class="home-health-highlight">
+        <div class="container">
+            <div class="highlight-content">
+                <div class="highlight-image">
+                    <div class="image-placeholder">
+                        <img src="https://images.unsplash.com/photo-1559757175-0eb30cd8c063?w=800&h=600&fit=crop&q=80" 
+                             alt="Medical alert button and emergency response device" 
+                             loading="lazy"
+                             onerror="this.src='https://via.placeholder.com/800x600/E8F4F8/5A5A5A?text=Lifeline+Emergency'">
+                    </div>
+                </div>
+                <div class="highlight-text">
+                    <h2>Lifeline Emergency Response</h2>
+                    <p>The Lifeline feature is a wearable emergency button that provides patients with immediate access to emergency medical assistance. This critical safety feature ensures help is always just a button press away.</p>
+                    <ul class="feature-list">
+                        <li>✓ 24/7 Emergency Response</li>
+                        <li>✓ Wearable Button Device</li>
+                        <li>✓ Direct Connection to Medical Staff</li>
+                        <li>✓ Rapid Response Times</li>
+                        <li>✓ Peace of Mind for Patients & Families</li>
+                    </ul>
+                    <p style="margin-top: 1.5rem;">The Lifeline system is monitored around the clock, ensuring that any emergency signal is immediately received and responded to by our medical team.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Departments Section -->
+    <section class="services-overview" id="departments">
+        <div class="container">
+            <h2 class="section-title">Hospital Departments</h2>
+            <div class="services-grid">
+                <div class="service-card">
+                    <div class="service-icon">🏥</div>
+                    <h3>Intensive Care Unit (ICU)</h3>
+                    <p>Advanced critical care with state-of-the-art monitoring equipment, life support systems, and expert medical staff available 24/7.</p>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">🚨</div>
+                    <h3>Emergency Department</h3>
+                    <p>24/7 emergency services with rapid response capabilities, trauma care, and immediate medical intervention for critical conditions.</p>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">🤱</div>
+                    <h3>Obstetrics & Maternity</h3>
+                    <p>Comprehensive maternal care, labor and delivery services, postpartum care, and newborn support in a family-centered environment.</p>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">👶</div>
+                    <h3>Pediatric Care</h3>
+                    <p>Specialized medical care for infants, children, and adolescents with age-appropriate treatments and family support services.</p>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">⚕️</div>
+                    <h3>Surgery Department</h3>
+                    <p>Advanced surgical procedures across multiple specialties with modern operating rooms and experienced surgical teams.</p>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">💪</div>
+                    <h3>Fitness Center</h3>
+                    <p>Rehabilitation and wellness programs designed to support patient recovery and promote long-term health and fitness.</p>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">🩹</div>
+                    <h3>Wound Healing Center</h3>
+                    <p>Specialized treatment for chronic and complex wounds using advanced wound care technologies and evidence-based protocols.</p>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">🏠</div>
+                    <h3>Home Health Care</h3>
+                    <p>Remote monitoring, clinician visits, and comprehensive home-based medical care services for patients who prefer home treatment.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Call to Action -->
+    <section class="home-health-highlight">
+        <div class="container">
+            <div class="form-container" style="max-width: 800px; text-align: center;">
+                <h2>Ready to Get Started?</h2>
+                <p style="font-size: 18px; margin-bottom: 2rem;">Contact us today to learn more about our services or schedule a consultation.</p>
+                <div class="hero-buttons" style="justify-content: center;">
+                    <a href="contact.html" class="btn btn-primary">Contact Us</a>
+                    <a href="technology.html" class="btn btn-secondary">Learn About Technology</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>General Hospital</h3>
+                    <p>Delivering exceptional healthcare services with cutting-edge technology and compassionate care.</p>
+                </div>
+                <div class="footer-section">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="about.html">About</a></li>
+                        <li><a href="services.html">Services</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Services</h4>
+                    <ul>
+                        <li><a href="services.html">Home Health Care</a></li>
+                        <li><a href="technology.html">Technology</a></li>
+                        <li><a href="services.html#departments">Departments</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Contact</h4>
+                    <p>Email: info@generalhospital.com</p>
+                    <p>Phone: (555) 123-4567</p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 General Hospital. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"></script>
+    <script src="js/main.js"></script>
+</body>
+</html>
+

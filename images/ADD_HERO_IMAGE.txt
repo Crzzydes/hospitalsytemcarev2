@@ -1,0 +1,15 @@
+INSTRUCTIONS TO ADD YOUR HERO BACKGROUND IMAGE:
+
+1. Save your medical consultation image file
+2. Name it exactly: hero-background.jpg
+3. Place it in this folder: images/
+4. Full path should be: images/hero-background.jpg
+
+The image will automatically appear as the hero section background!
+
+Image should show:
+- Hospital room with medical professionals
+- Elderly patient in bed
+- Two doctors and a nurse
+- Clean, modern hospital environment
+
